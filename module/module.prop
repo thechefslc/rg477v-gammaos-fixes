@@ -1,6 +1,6 @@
 id=rg477v_fixes
 name=RG477V Fixes (rumble + charge LED)
-version=v2
-versionCode=2
+version=v3
+versionCode=3
 author=TheChefSLC
-description=Game rumble + keyboard/touch vibration through the RG477V motor (vibebridge) and a red charge LED while charging (chargeled).
+description=Game rumble with variable strength + keyboard/touch vibration through the RG477V motor (vibebridge), and a charge LED: red while charging, green when full (chargeled).

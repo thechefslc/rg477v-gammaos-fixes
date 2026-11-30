@@ -16,7 +16,7 @@ keep() {  # keep <logname> <command...>: restart it if it ever exits
     ( while true; do "$@" >> "/data/local/tmp/$name.log" 2>&1; sleep 3; done ) &
 }
 
-keep chargeled /system/bin/sh "$MODDIR/chargeled.sh"
+keep chargeled "$MODDIR/chargeled"
 
 # wait (max 90 s) until gammapad holds an input event device = it has the joypad
 i=0
